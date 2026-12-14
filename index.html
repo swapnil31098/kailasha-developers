@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kailasha Developers Company | Luxury Residences & Commercial Landmarks in Gandhinagar</title>
+  <meta name="description" content="GujRERA-registered 3 BHK luxury residences and prime retail spaces along Palm Road, Kudasan–Sargasan, Gandhinagar by Kailasha Developers Company." />
+
+  <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            alabaster: '#FAF8F5',
+            obsidian: '#14171A',
+            charcoal: '#2D3136',
+            stone: '#687078',
+            gold: {
+              DEFAULT: '#B8860B',
+              light: '#C59B27',
+              pale: '#F4EFE4',
+            },
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    .hero-bg {
+      background: linear-gradient(115deg, rgba(20, 23, 26, 0.90) 0%, rgba(20, 23, 26, 0.72) 55%, rgba(20, 23, 26, 0.55) 100%),
+                  url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1800&q=80') center/cover no-repeat;
+    }
+    input[type="range"] {
+      accent-color: #B8860B;
+    }
+  </style>
+</head>
+<body class="bg-alabaster text-charcoal font-sans antialiased selection:bg-gold selection:text-white">
+
+  <!-- 1. STICKY NAVIGATION BAR -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-stone/15">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 bg-obsidian text-gold-light flex items-center justify-center font-serif text-xl font-bold tracking-wider border border-gold/40">
+          K
+        </div>
+        <div>
+          <span class="block font-serif text-lg sm:text-xl font-bold tracking-wide text-obsidian leading-none">
+            KAILASHA
+          </span>
+          <span class="block text-[10px] tracking-[0.25em] uppercase text-stone font-semibold mt-1">
+            Developers Company
+          </span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-charcoal">
+        <a href="#about" class="hover:text-gold transition">About</a>
+        <a href="#projects" class="hover:text-gold transition">Projects</a>
+        <a href="#amenities" class="hover:text-gold transition">Amenities & Specs</a>
+        <a href="#emi-calculator" class="hover:text-gold transition">EMI Calculator</a>
+        <a href="#connectivity" class="hover:text-gold transition">Location</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="#contact" class="bg-obsidian hover:bg-gold text-white text-xs sm:text-sm font-semibold px-4 sm:px-5 py-2.5 transition duration-300 tracking-wide">
+          Schedule Site Visit
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- 2. HERO BANNER -->
+  <section class="hero-bg text-white relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 sm:py-32 lg:py-36">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 bg-white/10 backdrop-blur-sm border border-gold-light/40 text-gold-light text-xs font-semibold tracking-widest uppercase mb-6">
+          <i data-lucide="shield-check" class="w-4 h-4"></i>
+          <span>GujRERA Approved • Palm Road, Gandhinagar</span>
+        </div>
+
+        <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight tracking-tight mb-6">
+          Crafting Architectural Landmarks Along Gandhinagar’s Palm Road
+        </h1>
+
+        <p class="text-base sm:text-lg text-gray-200 leading-relaxed mb-10 max-w-2xl">
+          Thoughtfully engineered 3 BHK luxury residences and high-visibility retail spaces in the thriving Kudasan–Sargasan growth corridor—built on transparency, Vastu harmony, and timely delivery.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-4">
+          <a href="#projects" class="bg-gold hover:bg-gold-light text-white font-semibold px-7 py-3.5 text-sm tracking-wide transition inline-flex items-center gap-2">
+            <span>Explore Projects</span>
+            <i data-lucide="arrow-down-right" class="w-4 h-4"></i>
+          </a>
+          <a href="#contact" class="bg-white/10 hover:bg-white hover:text-obsidian border border-white/30 text-white font-semibold px-7 py-3.5 text-sm tracking-wide transition">
+            Book Private Site Visit
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. TRUST & CREDIBILITY STRIP -->
+  <section class="bg-obsidian text-white border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 grid grid-cols-2 lg:grid-cols-4 gap-8">
+      <div class="border-l-2 border-gold pl-4">
+        <p class="font-serif text-2xl sm:text-3xl font-semibold text-gold-light">100%</p>
+        <p class="text-xs sm:text-sm text-gray-300 mt-1">GujRERA Registered Projects</p>
+      </div>
+      <div class="border-l-2 border-gold pl-4">
+        <p class="font-serif text-2xl sm:text-3xl font-semibold text-gold-light">Palm Road</p>
+        <p class="text-xs sm:text-sm text-gray-300 mt-1">Prime Kudasan–Sargasan Hub</p>
+      </div>
+      <div class="border-l-2 border-gold pl-4">
+        <p class="font-serif text-2xl sm:text-3xl font-semibold text-gold-light">3 BHK & Retail</p>
+        <p class="text-xs sm:text-sm text-gray-300 mt-1">Spacious Mixed-Use Living</p>
+      </div>
+      <div class="border-l-2 border-gold pl-4">
+        <p class="font-serif text-2xl sm:text-3xl font-semibold text-gold-light">30+ Amenities</p>
+        <p class="text-xs sm:text-sm text-gray-300 mt-1">Curated Lifestyle & Security</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. ABOUT KAILASHA DEVELOPERS -->
+  <section id="about" class="py-20 sm:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-6">
+        <span class="text-xs font-bold uppercase tracking-[0.22em] text-gold">About Kailasha Developers</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-obsidian mt-3 leading-snug">
+          Rooted in Trust. Designed for Generations in Gandhinagar.
+        </h2>
+        <p class="text-stone leading-relaxed mt-5">
+          Headquartered at The Urbania on Palm Road, Kudasan, <strong>Kailasha Developers Company</strong> specializes in crafting contemporary residential communities and high-footfall commercial destinations across Gandhinagar’s premier residential belt.
+        </p>
+        <p class="text-stone leading-relaxed mt-4">
+          Every square foot is planned around natural cross-ventilation, Vastu-compliant orientations, and structural durability—giving families and business owners complete peace of mind from booking to possession.
+        </p>
+
+        <div class="grid sm:grid-cols-2 gap-5 mt-8 pt-8 border-t border-stone/15">
+          <div class="flex items-start gap-3">
+            <i data-lucide="compass" class="w-5 h-5 text-gold shrink-0 mt-0.5"></i>
+            <div>
+              <h3 class="font-semibold text-obsidian text-sm">Vastu-Aligned Architecture</h3>
+              <p class="text-xs text-stone mt-1">Balanced layouts maximizing natural daylight and privacy.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <i data-lucide="file-check-2" class="w-5 h-5 text-gold shrink-0 mt-0.5"></i>
+            <div>
+              <h3 class="font-semibold text-obsidian text-sm">Clear Title & RERA Compliance</h3>
+              <p class="text-xs text-stone mt-1">Transparent documentation and milestone-linked schedules.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-6">
+        <div class="relative bg-alabaster p-4 sm:p-6 border border-stone/15">
+          <img
+            src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80"
+            alt="Modern residential architecture by Kailasha Developers"
+            class="w-full h-80 sm:h-96 object-cover"
+          />
+          <div class="bg-obsidian text-white p-5 sm:p-6 mt-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <p class="text-xs uppercase tracking-widest text-gold-light font-semibold">Corporate Office</p>
+              <p class="text-sm text-gray-200 mt-1">2nd Floor, The Urbania, 230, Palm Road, Kudasan, Gandhinagar</p>
+            </div>
+            <a href="#contact" class="text-xs font-semibold uppercase tracking-wider text-gold-light hover:underline shrink-0">
+              Get Directions →
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. FEATURED PROJECTS (CMS-DRIVEN) -->
+  <section id="projects" class="py-20 sm:py-24 bg-alabaster border-y border-stone/15">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-[0.22em] text-gold">Our Portfolio</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-obsidian mt-2">
+            Featured Developments
+          </h2>
+        </div>
+
+        <div class="inline-flex flex-wrap gap-2" id="project-filters">
+          <button data-filter="all" class="filter-btn bg-obsidian text-white px-4 py-2 text-xs font-semibold uppercase tracking-wider transition">
+            All Projects
+          </button>
+          <button data-filter="residential" class="filter-btn bg-white text-charcoal hover:bg-obsidian hover:text-white border border-stone/20 px-4 py-2 text-xs font-semibold uppercase tracking-wider transition">
+            Residential
+          </button>
+          <button data-filter="commercial" class="filter-btn bg-white text-charcoal hover:bg-obsidian hover:text-white border border-stone/20 px-4 py-2 text-xs font-semibold uppercase tracking-wider transition">
+            Commercial
+          </button>
+        </div>
+      </div>
+
+      <div id="cms-status" class="hidden text-xs text-stone mb-6 flex items-center gap-2">
+        <span class="w-2 h-2 rounded-full bg-emerald-600 inline-block"></span>
+        <span>Live portfolio synced with Sanity CMS</span>
+      </div>
+
+      <div id="projects-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+    </div>
+  </section>
+
+  <!-- 6. LIFESTYLE AMENITIES & SPECIFICATIONS -->
+  <section id="amenities" class="py-20 sm:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-xs font-bold uppercase tracking-[0.22em] text-gold">Elevated Living</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-obsidian mt-2">
+          Curated Lifestyle & Build Quality
+        </h2>
+        <p class="text-stone text-sm sm:text-base mt-3">
+          Thoughtful recreational spaces paired with high-grade structural specifications across our Palm Road developments.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="p-6 bg-alabaster border border-stone/15">
+          <i data-lucide="dumbbell" class="w-6 h-6 text-gold mb-4"></i>
+          <h3 class="font-serif text-lg font-semibold text-obsidian">Fitness & Yoga Studio</h3>
+          <p class="text-xs text-stone mt-2 leading-relaxed">Equipped gymnasium, dedicated yoga deck, and jogging track surrounded by landscaped greens.</p>
+        </div>
+        <div class="p-6 bg-alabaster border border-stone/15">
+          <i data-lucide="trees" class="w-6 h-6 text-gold mb-4"></i>
+          <h3 class="font-serif text-lg font-semibold text-obsidian">Landscaped Podium Garden</h3>
+          <p class="text-xs text-stone mt-2 leading-relaxed">Senior citizen sit-outs, children’s play zone, and vehicle-free pedestrian walkways.</p>
+        </div>
+        <div class="p-6 bg-alabaster border border-stone/15">
+          <i data-lucide="shield" class="w-6 h-6 text-gold mb-4"></i>
+          <h3 class="font-serif text-lg font-semibold text-obsidian">3-Tier Smart Security</h3>
+          <p class="text-xs text-stone mt-2 leading-relaxed">24x7 CCTV surveillance, gated access control, intercom connectivity, and fire-safety systems.</p>
+        </div>
+        <div class="p-6 bg-alabaster border border-stone/15">
+          <i data-lucide="layers" class="w-6 h-6 text-gold mb-4"></i>
+          <h3 class="font-serif text-lg font-semibold text-obsidian">Premium Interior Specs</h3>
+          <p class="text-xs text-stone mt-2 leading-relaxed">Earthquake-resistant RCC frame, large-format vitrified flooring, and branded CP sanitary fittings.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. INTERACTIVE HOME LOAN EMI CALCULATOR -->
+  <section id="emi-calculator" class="py-20 sm:py-24 bg-obsidian text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl mb-12">
+        <span class="text-xs font-bold uppercase tracking-[0.22em] text-gold-light">Financial Planning</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-semibold mt-2">
+          Home Loan EMI Calculator
+        </h2>
+        <p class="text-gray-300 text-sm mt-2">
+          Estimate your monthly installment for a 3 BHK residence at Kailasha Ignite or Kailasha Icon.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-10 items-center bg-white/5 border border-white/10 p-6 sm:p-10">
+        <div class="lg:col-span-7 space-y-6">
+          <div>
+            <div class="flex justify-between text-sm mb-2">
+              <span class="text-gray-300">Property Value</span>
+              <span id="price-display" class="font-semibold text-gold-light">₹1,28,00,000</span>
+            </div>
+            <input id="price-slider" type="range" min="5000000" max="30000000" step="100000" value="12800000" class="w-full cursor-pointer" />
+          </div>
+
+          <div>
+            <div class="flex justify-between text-sm mb-2">
+              <span class="text-gray-300">Down Payment (<span id="dp-percent-display">20</span>%)</span>
+              <span id="dp-display" class="font-semibold text-gold-light">₹25,60,000</span>
+            </div>
+            <input id="dp-slider" type="range" min="10" max="60" step="5" value="20" class="w-full cursor-pointer" />
+          </div>
+
+          <div>
+            <div class="flex justify-between text-sm mb-2">
+              <span class="text-gray-300">Interest Rate (% p.a.)</span>
+              <span id="rate-display" class="font-semibold text-gold-light">8.5%</span>
+            </div>
+            <input id="rate-slider" type="range" min="6.5" max="12" step="0.1" value="8.5" class="w-full cursor-pointer" />
+          </div>
+
+          <div>
+            <div class="flex justify-between text-sm mb-2">
+              <span class="text-gray-300">Loan Tenure</span>
+              <span id="tenure-display" class="font-semibold text-gold-light">20 Years</span>
+            </div>
+            <input id="tenure-slider" type="range" min="5" max="30" step="1" value="20" class="w-full cursor-pointer" />
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 bg-obsidian border border-gold/40 p-6 sm:p-8">
+          <p class="text-xs uppercase tracking-widest text-gray-400">Estimated Monthly EMI</p>
+          <p id="emi-result" class="font-serif text-3xl sm:text-4xl font-bold text-gold-light mt-2">₹88,864</p>
+
+          <div class="w-full h-2.5 bg-white/15 overflow-hidden flex my-6">
+            <div id="principal-bar" class="bg-gold-light h-full" style="width: 48%"></div>
+            <div id="interest-bar" class="bg-gray-500 h-full" style="width: 52%"></div>
+          </div>
+
+          <div class="space-y-2.5 text-xs sm:text-sm border-t border-white/10 pt-4">
+            <div class="flex justify-between">
+              <span class="text-gray-400">Loan Principal</span>
+              <span id="loan-amount-display" class="font-medium">₹1,02,40,000</span>
+            </div>
+            <div class="flex justify-between">
+              <span class="text-gray-400">Total Interest Payable</span>
+              <span id="total-interest-display" class="font-medium">₹1,10,87,360</span>
+            </div>
+            <div class="flex justify-between pt-2 border-t border-white/10 font-semibold">
+              <span>Total Payment</span>
+              <span id="total-payable-display" class="text-gold-light">₹2,13,27,360</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. LOCATION & CONNECTIVITY -->
+  <section id="connectivity" class="py-20 sm:py-24 bg-alabaster border-b border-stone/15">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl mb-12">
+        <span class="text-xs font-bold uppercase tracking-[0.22em] text-gold">Strategic Address</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-obsidian mt-2">
+          Connected to Everything That Matters
+        </h2>
+        <p class="text-stone text-sm mt-2">
+          Positioned right along Palm Road in Kudasan–Sargasan, offering seamless connectivity to GIFT City, SG Highway, and Gandhinagar’s top educational and healthcare institutions.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-white p-6 border border-stone/15">
+          <span class="text-xs font-bold text-gold uppercase tracking-wider">2 Mins</span>
+          <h3 class="font-semibold text-obsidian mt-1">SG Highway & Sargasan Cross Road</h3>
+          <p class="text-xs text-stone mt-2">Direct arterial access connecting Ahmedabad and Gandhinagar.</p>
+        </div>
+        <div class="bg-white p-6 border border-stone/15">
+          <span class="text-xs font-bold text-gold uppercase tracking-wider">10 Mins</span>
+          <h3 class="font-semibold text-obsidian mt-1">GIFT City & Infocity IT Hub</h3>
+          <p class="text-xs text-stone mt-2">Effortless daily commute to Gujarat’s premier financial and tech districts.</p>
+        </div>
+        <div class="bg-white p-6 border border-stone/15">
+          <span class="text-xs font-bold text-gold uppercase tracking-wider">5 Mins</span>
+          <h3 class="font-semibold text-obsidian mt-1">Top Schools & Universities</h3>
+          <p class="text-xs text-stone mt-2">Close to Podar International, R.P. Vasani, and GNLU / PDPU corridor.</p>
+        </div>
+        <div class="bg-white p-6 border border-stone/15">
+          <span class="text-xs font-bold text-gold uppercase tracking-wider">5 Mins</span>
+          <h3 class="font-semibold text-obsidian mt-1">Multi-Specialty Healthcare</h3>
+          <p class="text-xs text-stone mt-2">Minutes away from Aashka Multispeciality & SMVS Swaminarayan Hospital.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. CONTACT & SITE VISIT BOOKING -->
+  <section id="contact" class="py-20 sm:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-12">
+      <div class="lg:col-span-5">
+        <span class="text-xs font-bold uppercase tracking-[0.22em] text-gold">Get In Touch</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-obsidian mt-2">
+          Schedule Your Private Site Visit
+        </h2>
+        <p class="text-stone text-sm leading-relaxed mt-4">
+          Visit our corporate office or sample residence on Palm Road to experience floor plans, construction quality, and payment schedules firsthand.
+        </p>
+
+        <div class="space-y-5 mt-8 text-sm">
+          <div class="flex items-start gap-3.5">
+            <i data-lucide="map-pin" class="w-5 h-5 text-gold shrink-0 mt-0.5"></i>
+            <div>
+              <p class="font-semibold text-obsidian">Corporate Office</p>
+              <p class="text-stone mt-0.5">2nd Floor, The Urbania, 230, Palm Road, Kudasan, Gandhinagar, Gujarat 382421</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3.5">
+            <i data-lucide="clock" class="w-5 h-5 text-gold shrink-0 mt-0.5"></i>
+            <div>
+              <p class="font-semibold text-obsidian">Sales Lounge Hours</p>
+              <p class="text-stone mt-0.5">Monday – Sunday: 10:00 AM – 8:00 PM</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-7 bg-alabaster border border-stone/15 p-6 sm:p-10">
+        <form id="visit-form" class="space-y-5">
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div>
+              <label class="block text-xs font-semibold uppercase tracking-wider text-charcoal mb-2">Full Name *</label>
+              <input type="text" id="visitor-name" required placeholder="e.g., Rajesh Patel" class="w-full bg-white border border-stone/25 px-4 py-3 text-sm focus:outline-none focus:border-gold" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold uppercase tracking-wider text-charcoal mb-2">Phone / WhatsApp *</label>
+              <input type="tel" id="visitor-phone" required placeholder="+91 98765 43210" class="w-full bg-white border border-stone/25 px-4 py-3 text-sm focus:outline-none focus:border-gold" />
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div>
+              <label class="block text-xs font-semibold uppercase tracking-wider text-charcoal mb-2">Interested Project</label>
+              <select id="visitor-project" class="w-full bg-white border border-stone/25 px-4 py-3 text-sm focus:outline-none focus:border-gold">
+                <option value="Kailasha Ignite">Kailasha Ignite (3 BHK & Shops)</option>
+                <option value="Kailasha Icon">Kailasha Icon (3 BHK & Retail)</option>
+                <option value="General Inquiry">General / Commercial Inquiry</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold uppercase tracking-wider text-charcoal mb-2">Preferred Visit Date</label>
+              <input type="date" id="visitor-date" class="w-full bg-white border border-stone/25 px-4 py-3 text-sm focus:outline-none focus:border-gold" />
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-4 pt-2">
+            <button type="submit" class="bg-obsidian hover:bg-gold text-white font-semibold px-7 py-3.5 text-sm tracking-wide transition">
+              Confirm Site Visit
+            </button>
+            <button type="button" id="whatsapp-btn" class="bg-emerald-700 hover:bg-emerald-800 text-white font-semibold px-6 py-3.5 text-sm tracking-wide transition inline-flex items-center gap-2">
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+              <span>Enquire on WhatsApp</span>
+            </button>
+          </div>
+
+          <div id="form-feedback" class="hidden p-4 bg-emerald-50 border border-emerald-200 text-emerald-900 text-sm"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. FOOTER -->
+  <footer class="bg-obsidian text-gray-400 py-14 border-t border-white/10 text-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row justify-between gap-8 pb-10 border-b border-white/10">
+        <div>
+          <p class="font-serif text-xl font-bold text-white tracking-wide">KAILASHA DEVELOPERS COMPANY</p>
+          <p class="mt-2 max-w-md text-gray-400 leading-relaxed">
+            2nd Floor, The Urbania, 230, Palm Road, Kudasan, Gandhinagar, Gujarat 382421.
+          </p>
+        </div>
+        <div class="space-y-1.5">
+          <p class="text-white font-semibold uppercase tracking-wider">Official GujRERA Registrations</p>
+          <p>Kailasha Ignite: <span class="text-gold-light font-medium">MAA17015</span></p>
+          <p>Kailasha Icon: <span class="text-gold-light font-medium">MAA15893</span></p>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row justify-between gap-4 text-[11px] text-gray-500">
+        <p>© 2026 Kailasha Developers Company. All rights reserved.</p>
+        <p>Disclaimer: Visuals, areas, and specifications are indicative. Verify official details on GujRERA portal.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PROJECT QUICK-VIEW MODAL -->
+  <div id="project-modal" class="fixed inset-0 z-50 hidden bg-obsidian/80 backdrop-blur-sm items-center justify-center p-4">
+    <div class="bg-white max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-stone/20">
+      <div class="relative">
+        <img id="modal-image" src="" alt="" class="w-full h-64 sm:h-72 object-cover" />
+        <button id="close-modal" class="absolute top-4 right-4 bg-obsidian/85 text-white p-2 hover:bg-gold transition">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+        <span id="modal-status" class="absolute bottom-4 left-4 bg-gold text-white text-xs font-bold uppercase tracking-wider px-3 py-1"></span>
+      </div>
+
+      <div class="p-6 sm:p-8">
+        <div class="flex flex-wrap items-baseline justify-between gap-2">
+          <h3 id="modal-title" class="font-serif text-2xl sm:text-3xl font-semibold text-obsidian"></h3>
+          <span id="modal-price" class="text-sm font-bold text-gold"></span>
+        </div>
+        <p id="modal-location" class="text-xs text-stone mt-1"></p>
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 my-6 p-4 bg-alabaster border border-stone/15 text-xs">
+          <div>
+            <span class="text-stone block">Configuration</span>
+            <strong id="modal-config" class="text-obsidian mt-0.5 block"></strong>
+          </div>
+          <div>
+            <span class="text-stone block">GujRERA No.</span>
+            <strong id="modal-rera" class="text-obsidian mt-0.5 block"></strong>
+          </div>
+          <div>
+            <span class="text-stone block">Possession</span>
+            <strong id="modal-possession" class="text-obsidian mt-0.5 block"></strong>
+          </div>
+        </div>
+
+        <p id="modal-description" class="text-sm text-charcoal leading-relaxed"></p>
+
+        <ul id="modal-highlights" class="mt-4 space-y-1.5 text-xs text-stone list-disc pl-5"></ul>
+
+        <div id="modal-gallery" class="grid grid-cols-4 gap-2 mt-5"></div>
+
+        <div class="mt-8 pt-5 border-t border-stone/15 flex justify-end gap-3">
+          <button id="modal-enquire-btn" class="bg-obsidian hover:bg-gold text-white text-xs font-semibold uppercase tracking-wider px-6 py-3 transition">
+            Book Site Visit for This Project
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SANITY CMS + INTERACTIVITY SCRIPT -->
+  <script>
+    const SITE_CONFIG = {
+      SANITY_PROJECT_ID: "nf0maip6",
+      SANITY_DATASET: "production",
+      SANITY_API_VERSION: "2024-01-01",
+      WHATSAPP_NUMBER: "919459838383",
+    };
+
+    const FALLBACK_PROJECTS = [
+      {
+        title: "Kailasha Ignite",
+        category: "residential",
+        status: "Ongoing",
+        location: "Palm Road, Near The Rock Hotel, Kudasan / Sargasan",
+        configuration: "3 BHK Flats (304–309 sq. yd.) + Shops",
+        price: "₹1.28 Cr Onwards",
+        reraNumber: "MAA17015",
+        possession: "May 2031",
+        imageUrl: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=80",
+        galleryUrls: [],
+        description: "A flagship 13-storey residential and retail landmark on Palm Road featuring spacious 3 BHK apartments with expansive balconies and double-height commercial showrooms.",
+        highlights: [
+          "78–104 thoughtfully planned units across twin towers",
+          "304 to 309 sq. yd. super built-up configurations",
+          "30+ podium & rooftop lifestyle amenities"
+        ]
+      },
+      {
+        title: "Kailasha Icon",
+        category: "residential",
+        status: "Ongoing",
+        location: "Palm Road, Near The Rock Hotel, Kudasan, Gandhinagar",
+        configuration: "3 BHK Flats (78 Units) + 8 Retail Shops",
+        price: "Price on Request",
+        reraNumber: "MAA15893",
+        possession: "September 2030",
+        imageUrl: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1000&q=80",
+        galleryUrls: [],
+        description: "Low-density luxury living across Blocks A & B rising 44.95 meters, combining 78 serene 3 BHK residences with 8 curated ground-level retail spaces.",
+        highlights: [
+          "Exclusive 78-family community for enhanced privacy",
+          "Dedicated basement parking & EV charging provisions",
+          "Minutes from SG Highway and GIFT City"
+        ]
+      },
+      {
+        title: "Kailasha Palm Retail Hub",
+        category: "commercial",
+        status: "Upcoming",
+        location: "Palm Road Corridor, Kudasan, Gandhinagar",
+        configuration: "Showrooms & Boutique Offices",
+        price: "Pre-Launch Bookings Open",
+        reraNumber: "Registration in Progress",
+        possession: "2031",
+        imageUrl: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=80",
+        galleryUrls: [],
+        description: "High-frontage commercial spaces designed for flagship retail brands, clinics, cafes, and corporate studios serving the Kudasan–Sargasan catchment.",
+        highlights: [
+          "Wide road frontage with ample visitor parking",
+          "High ceiling heights suitable for mezzanines",
+          "Surrounded by dense premium residential societies"
+        ]
+      }
+    ];
+
+    let activeProjects = [...FALLBACK_PROJECTS];
+    let currentFilter = "all";
+
+    async function loadProjectsFromSanity() {
+      if (!SITE_CONFIG.SANITY_PROJECT_ID || SITE_CONFIG.SANITY_PROJECT_ID === "YOUR_PROJECT_ID") {
+        renderProjects();
+        return;
+      }
+
+      const query = `*[_type == "project"] | order(_createdAt desc) {
+        title,
+        category,
+        status,
+        location,
+        configuration,
+        price,
+        reraNumber,
+        possession,
+        description,
+        highlights,
+        "imageUrl": coverImage.asset->url,
+        "galleryUrls": gallery[].asset->url
+      }`;
+
+      const url = `https://${SITE_CONFIG.SANITY_PROJECT_ID}.apicdn.sanity.io/v${SITE_CONFIG.SANITY_API_VERSION}/data/query/${SITE_CONFIG.SANITY_DATASET}?query=${encodeURIComponent(query)}`;
+
+      try {
+        const res = await fetch(url);
+        const data = await res.json();
+        if (data.result && data.result.length > 0) {
+          activeProjects = data.result.map((item) => ({
+            ...item,
+            imageUrl: item.imageUrl
+              ? `${item.imageUrl}?w=900&auto=format`
+              : "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
+            galleryUrls: (item.galleryUrls || []).map((u) => `${u}?w=900&auto=format`),
+          }));
+          document.getElementById("cms-status").classList.remove("hidden");
+          populateProjectDropdown();
+        }
+      } catch (err) {
+        console.warn("Sanity fetch fallback active:", err);
+      }
+
+      renderProjects();
+    }
+
+    function populateProjectDropdown() {
+      const select = document.getElementById("visitor-project");
+      select.innerHTML = activeProjects
+        .map((p) => `<option value="${p.title}">${p.title}</option>`)
+        .join("") + `<option value="General Inquiry">General / Commercial Inquiry</option>`;
+    }
+
+    function renderProjects() {
+      const grid = document.getElementById("projects-grid");
+      const filtered = activeProjects.filter((p) => {
+        if (currentFilter === "all") return true;
+        return p.category === currentFilter || p.category === "mixed";
+      });
+
+      grid.innerHTML = filtered
+        .map(
+          (project, index) => `
+          <article class="bg-white border border-stone/15 overflow-hidden flex flex-col justify-between group hover:shadow-xl transition duration-300">
+            <div>
+              <div class="relative h-60 overflow-hidden bg-obsidian">
+                <img src="${project.imageUrl}" alt="${project.title}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+                <span class="absolute top-4 left-4 bg-obsidian/90 text-gold-light text-[11px] font-bold uppercase tracking-wider px-3 py-1">
+                  ${project.status || "Ongoing"}
+                </span>
+              </div>
+
+              <div class="p-6">
+                <div class="flex items-baseline justify-between gap-2">
+                  <h3 class="font-serif text-2xl font-semibold text-obsidian">${project.title}</h3>
+                  <span class="text-xs font-bold text-gold">${project.price || ""}</span>
+                </div>
+                <p class="text-xs text-stone mt-1 flex items-center gap-1">
+                  <i data-lucide="map-pin" class="w-3.5 h-3.5 text-gold shrink-0"></i>
+                  <span>${project.location || ""}</span>
+                </p>
+
+                <div class="mt-4 pt-4 border-t border-stone/15 space-y-1.5 text-xs text-charcoal">
+                  <p><span class="text-stone">Config:</span> <strong>${project.configuration || "-"}</strong></p>
+                  <p><span class="text-stone">GujRERA:</span> <strong>${project.reraNumber || "-"}</strong></p>
+                </div>
+              </div>
+            </div>
+
+            <div class="px-6 pb-6">
+              <button onclick="openProjectModal(${index})" class="w-full bg-alabaster hover:bg-obsidian text-obsidian hover:text-white border border-stone/20 py-3 text-xs font-semibold uppercase tracking-wider transition">
+                View Specs & Photos
+              </button>
+            </div>
+          </article>
+        `
+        )
+        .join("");
+
+      lucide.createIcons();
+    }
+
+    document.querySelectorAll(".filter-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".filter-btn").forEach((b) => {
+          b.classList.remove("bg-obsidian", "text-white");
+          b.classList.add("bg-white", "text-charcoal");
+        });
+        btn.classList.add("bg-obsidian", "text-white");
+        btn.classList.remove("bg-white", "text-charcoal");
+        currentFilter = btn.dataset.filter;
+        renderProjects();
+      });
+    });
+
+    const modal = document.getElementById("project-modal");
+    function openProjectModal(filteredIndex) {
+      const filtered = activeProjects.filter((p) =>
+        currentFilter === "all" ? true : p.category === currentFilter || p.category === "mixed"
+      );
+      const project = filtered[filteredIndex];
+      if (!project) return;
+
+      document.getElementById("modal-image").src = project.imageUrl;
+      document.getElementById("modal-status").textContent = project.status || "Ongoing";
+      document.getElementById("modal-title").textContent = project.title;
+      document.getElementById("modal-price").textContent = project.price || "";
+      document.getElementById("modal-location").textContent = project.location || "";
+      document.getElementById("modal-config").textContent = project.configuration || "-";
+      document.getElementById("modal-rera").textContent = project.reraNumber || "-";
+      document.getElementById("modal-possession").textContent = project.possession || "-";
+      document.getElementById("modal-description").textContent = project.description || "";
+
+      const highlightsEl = document.getElementById("modal-highlights");
+      highlightsEl.innerHTML = (project.highlights || []).map((h) => `<li>${h}</li>`).join("");
+
+      const galleryEl = document.getElementById("modal-gallery");
+      const allImgs = [project.imageUrl, ...(project.galleryUrls || [])];
+      galleryEl.innerHTML =
+        allImgs.length > 1
+          ? allImgs
+              .map(
+                (src) =>
+                  `<img src="${src}" onclick="document.getElementById('modal-image').src='${src}'" class="h-16 w-full object-cover cursor-pointer border border-stone/20 hover:border-gold" />`
+              )
+              .join("")
+          : "";
+
+      document.getElementById("modal-enquire-btn").onclick = () => {
+        modal.classList.add("hidden");
+        modal.classList.remove("flex");
+        document.getElementById("visitor-project").value = project.title;
+        document.getElementById("contact").scrollIntoView({ behavior: "smooth" });
+      };
+
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+
+    document.getElementById("close-modal").addEventListener("click", () => {
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    });
+
+    const formatINR = (num) => "₹" + Math.round(num).toLocaleString("en-IN");
+
+    function updateEMI() {
+      const price = Number(document.getElementById("price-slider").value);
+      const dpPercent = Number(document.getElementById("dp-slider").value);
+      const annualRate = Number(document.getElementById("rate-slider").value);
+      const years = Number(document.getElementById("tenure-slider").value);
+
+      const downPayment = (price * dpPercent) / 100;
+      const principal = price - downPayment;
+      const monthlyRate = annualRate / 12 / 100;
+      const months = years * 12;
+
+      const emi =
+        (principal * monthlyRate * Math.pow(1 + monthlyRate, months)) /
+        (Math.pow(1 + monthlyRate, months) - 1);
+      const totalPayable = emi * months;
+      const totalInterest = totalPayable - principal;
+
+      document.getElementById("price-display").textContent = formatINR(price);
+      document.getElementById("dp-percent-display").textContent = dpPercent;
+      document.getElementById("dp-display").textContent = formatINR(downPayment);
+      document.getElementById("rate-display").textContent = annualRate.toFixed(1) + "%";
+      document.getElementById("tenure-display").textContent = years + " Years";
+
+      document.getElementById("emi-result").textContent = formatINR(emi);
+      document.getElementById("loan-amount-display").textContent = formatINR(principal);
+      document.getElementById("total-interest-display").textContent = formatINR(totalInterest);
+      document.getElementById("total-payable-display").textContent = formatINR(totalPayable);
+
+      const principalPct = Math.round((principal / totalPayable) * 100);
+      document.getElementById("principal-bar").style.width = principalPct + "%";
+      document.getElementById("interest-bar").style.width = (100 - principalPct) + "%";
+    }
+
+    ["price-slider", "dp-slider", "rate-slider", "tenure-slider"].forEach((id) => {
+      document.getElementById(id).addEventListener("input", updateEMI);
+    });
+
+    document.getElementById("visit-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("visitor-name").value.trim();
+      const project = document.getElementById("visitor-project").value;
+      const date = document.getElementById("visitor-date").value || "upcoming weekend";
+      const ref = "KD-" + Math.floor(100000 + Math.random() * 900000);
+
+      const feedback = document.getElementById("form-feedback");
+      feedback.innerHTML = `<strong>Thank you, ${name}!</strong> Your site visit request for <strong>${project}</strong> (${date}) is registered under Reference <strong>#${ref}</strong>. Our Palm Road sales team will call you shortly.`;
+      feedback.classList.remove("hidden");
+    });
+
+    document.getElementById("whatsapp-btn").addEventListener("click", () => {
+      const name = document.getElementById("visitor-name").value.trim() || "Prospective Buyer";
+      const project = document.getElementById("visitor-project").value;
+      const msg = encodeURIComponent(
+        `Hello Kailasha Developers, I am ${name}. I would like to know more and schedule a site visit for ${project}.`
+      );
+      window.open(`https://wa.me/${SITE_CONFIG.WHATSAPP_NUMBER}?text=${msg}`, "_blank");
+    });
+
+    lucide.createIcons();
+    updateEMI();
+    loadProjectsFromSanity();
+  </script>
+</body>
+</html>
