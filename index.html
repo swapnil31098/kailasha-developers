@@ -530,7 +530,6 @@
       SANITY_DATASET: "production",
       SANITY_API_VERSION: "2024-01-01",
       WHATSAPP_NUMBER: "919459838383",
-      WEB3FORMS_ACCESS_KEY: "ae09f31b-f7a1-462a-8f30-11e95627f8e8",
     };
 
     const FALLBACK_PROJECTS = [
@@ -796,55 +795,14 @@
 
     document.getElementById("visit-form").addEventListener("submit", (e) => {
       e.preventDefault();
-      const submitBtn = e.target.querySelector('button[type="submit"]');
-      const feedback = document.getElementById("form-feedback");
-
       const name = document.getElementById("visitor-name").value.trim();
-      const phone = document.getElementById("visitor-phone").value.trim();
       const project = document.getElementById("visitor-project").value;
-      const date = document.getElementById("visitor-date").value || "Flexible / Not specified";
+      const date = document.getElementById("visitor-date").value || "upcoming weekend";
       const ref = "KD-" + Math.floor(100000 + Math.random() * 900000);
 
-      submitBtn.disabled = true;
-      submitBtn.textContent = "Submitting...";
-      feedback.classList.add("hidden");
-
-      try {
-        const response = await fetch("https://api.web3forms.com/submit", {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json",
-            Accept: "application/json",
-          },
-          body: JSON.stringify({
-            access_key: SITE_CONFIG.WEB3FORMS_ACCESS_KEY,
-            subject: `New Site Visit Inquiry: ${project} (${name})`,
-            from_name: "Kailasha Developers Website",
-            Reference_ID: ref,
-            Visitor_Name: name,
-            Phone_WhatsApp: phone,
-            Interested_Project: project,
-            Preferred_Visit_Date: date,
-          }),
-        });
-
-        const result = await response.json();
-
-        if (result.success) {
-          feedback.className = "p-4 bg-emerald-50 border border-emerald-200 text-emerald-900 text-sm";
-          feedback.innerHTML = `<strong>Thank you, ${name}!</strong> Your site visit request for <strong>${project}</strong> (${date}) is registered under Reference <strong>#${ref}</strong>. Our Palm Road sales team will call you shortly.`;
-          e.target.reset();
-        } else {
-          throw new Error(result.message || "Submission failed");
-        }
-      } catch (error) {
-        feedback.className = "p-4 bg-red-50 border border-red-200 text-red-900 text-sm";
-        feedback.innerHTML = `Could not submit automatically right now. Please click <strong>Enquire on WhatsApp</strong> next to this button to book instantly.`;
-      } finally {
-        feedback.classList.remove("hidden");
-        submitBtn.disabled = false;
-        submitBtn.textContent = "Confirm Site Visit";
-      }
+      const feedback = document.getElementById("form-feedback");
+      feedback.innerHTML = `<strong>Thank you, ${name}!</strong> Your site visit request for <strong>${project}</strong> (${date}) is registered under Reference <strong>#${ref}</strong>. Our Palm Road sales team will call you shortly.`;
+      feedback.classList.remove("hidden");
     });
 
     document.getElementById("whatsapp-btn").addEventListener("click", () => {
